@@ -26,5 +26,7 @@ $(document).ready(function() {
 
 })
 $(function() {
-    $("#datepicker").datepicker();
+    if ($.fn.datepicker) {
+        $("#datepicker").datepicker();
+    }
 });
