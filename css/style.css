@@ -420,3 +420,16 @@
                                        .go-map iframe {
                                            width: 100%;
                                        }
+
+/* Mobile: keep the intro text readable over the photo */
+@media (max-width: 767px) {
+    .intro {
+        background-image: linear-gradient(rgba(255, 255, 255, 0.82), rgba(255, 255, 255, 0.82)), url(../assets/imgs/header.jpg);
+        background-position: center;
+        padding-bottom: 40px;
+    }
+    .intro p {
+        width: 100%;
+        color: #222;
+    }
+}
